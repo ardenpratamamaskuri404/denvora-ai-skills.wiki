@@ -8,5 +8,7 @@
 
 **Links**
 - [Repository](https://github.com/ardenpratamamaskuri404/denvora-ai-skills)
-- [Releases](https://github.com/ardenpratamamaskuri404/denvora-ai-skills/releases)
+- [Releases (v0.4.0)](https://github.com/ardenpratamamaskuri404/denvora-ai-skills/releases/tag/v0.4.0)
+- [GitHub Packages](https://github.com/ardenpratamamaskuri404/denvora-ai-skills/packages)
+- [skills.sh Directory](https://www.skills.sh/ardenpratamamaskuri404/denvora-ai-skills)
 - [Report Hallucination](https://github.com/ardenpratamamaskuri404/denvora-ai-skills/issues/new?template=hallucination-report.yml)
