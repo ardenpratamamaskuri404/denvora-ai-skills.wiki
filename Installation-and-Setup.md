@@ -1,4 +1,4 @@
-# Installation and Setup
+﻿# Installation and Setup
 
 ## 1. Skills CLI (Recommended)
 
@@ -47,7 +47,11 @@ Kiro supports both `.kiro/skills/` and `.kiro/steering/`:
 Tagged releases publish `@ardenpratamamaskuri404/denvora-ai-skills` to GitHub Packages:
 
 ```bash
-npm config set @ardenpratamamaskuri404:registry https://npm.pkg.github.com
+# 1. Authenticate in ~/.npmrc (replace YOUR_GITHUB_TOKEN with a classic PAT having read:packages)
+#    @ardenpratamamaskuri404:registry=https://npm.pkg.github.com
+#    //npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN
+
+# 2. Install the package
 npm install @ardenpratamamaskuri404/denvora-ai-skills
 ```
 
